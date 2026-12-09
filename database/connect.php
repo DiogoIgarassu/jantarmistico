@@ -9,10 +9,13 @@ function databaseConnection(): PDO
     }
     $settings = require $configFile;
     $db = $settings['database'] ?? [];
-    foreach (['host', 'name', 'user', 'password'] as $key) {
+    foreach (['host', 'name', 'user'] as $key) {
         if (!isset($db[$key]) || $db[$key] === '' || str_starts_with((string)$db[$key], 'PREENCHA_')) {
             throw new RuntimeException("Preencha o campo database.{$key} em config.php.");
         }
+    }
+    if (!array_key_exists('password', $db) || str_starts_with((string)$db['password'], 'PREENCHA_')) {
+        throw new RuntimeException('Preencha o campo database.password em config.php. Senha vazia é permitida no ambiente local.');
     }
 
     $port = (int)($db['port'] ?? 3306);

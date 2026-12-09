@@ -5,7 +5,7 @@ RewriteBase /jantarmistico/
 RewriteCond %{REQUEST_FILENAME} -f [OR]
 RewriteCond %{REQUEST_FILENAME} -d
 RewriteRule ^ - [L]
-RewriteRule ^(home|fantasias|mural|jogo|ingressos|pedido|admin|localizacao)/?$ index.php [QSA,L]
+RewriteRule ^(home|fantasias|mural|jogo|ingressos|pedido|admin|localizacao|chat)/?$ index.php [QSA,L]
 <FilesMatch "^(\.env|config\.php|composer\.(json|lock)|README\.md|Prompt_.*\.md)$">
   Require all denied
 </FilesMatch>

@@ -1,4 +1,17 @@
-# Configuração MySQL da HostGator
+# Configuração MySQL local e HostGator
+
+## XAMPP local
+
+O `config.php` deste projeto já está preparado para a configuração padrão do XAMPP: host `127.0.0.1`, porta `3306`, banco `jantarmistico`, usuário `root` e senha vazia. O MySQL local deve estar iniciado no XAMPP Control Panel. Se você alterou o usuário, a senha ou a porta, ajuste os campos em `config.php`.
+
+Teste a conexão e as tabelas do chat com:
+
+```sh
+php scripts/test-db.php
+php scripts/test-chat.php
+```
+
+## HostGator
 
 Edite `config.php` na pasta principal do projeto e preencha a seção `database` com os dados mostrados em **cPanel → Bancos de dados MySQL**:
 
