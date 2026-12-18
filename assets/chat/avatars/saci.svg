@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title">
+<title id="title">Saci</title>
+<defs><radialGradient id="night"><stop stop-color="#413055"/><stop offset="1" stop-color="#171323"/></radialGradient></defs>
+<circle cx="48" cy="48" r="46" fill="url(#night)" stroke="#c6a96c" stroke-width="2"/>
+<circle cx="48" cy="48" r="40" fill="none" stroke="#9471af" stroke-opacity=".45"/>
+<path d="M10 70Q17 63 21 71T32 70M65 72Q75 60 81 71" fill="none" stroke="#b89a69" stroke-opacity=".45" stroke-width="2"/>
+<path d="M21 49Q15 27 36 22Q46 14 59 22Q81 28 75 55L67 72H29Z" fill="#321d19" stroke="#18121e" stroke-width="4"/><ellipse cx="48" cy="51" rx="23" ry="27" fill="#925239" stroke="#4b3029" stroke-width="3"/><path d="M20 35Q43 27 76 35L70 21Q51 9 29 20Z" fill="#b52c42" stroke="#e27568" stroke-width="3"/><path d="M26 31Q45 25 70 31" fill="none" stroke="#f2c35d" stroke-width="3"/><path d="M31 47Q38 43 43 47M56 47Q62 44 66 48" stroke="#1c1820" stroke-width="3" stroke-linecap="round"/><path d="M32 60Q39 68 48 62" fill="none" stroke="#edb47d" stroke-width="3"/><path d="M53 56L65 59L55 64" fill="#322027" stroke="#1b1720" stroke-width="2"/><path d="M64 26Q78 17 73 12" fill="none" stroke="#e3dbd1" stroke-width="3" stroke-linecap="round"/>
+<path d="M15 49L18 46L21 49L18 52ZM76 58L79 55L82 58L79 61Z" fill="#f2d88e" opacity=".8"/>
+</svg>

@@ -18,5 +18,17 @@ return [
     'sales' => ['opens_at' => '2027-01-09 00:00:00', 'hold_minutes' => 15],
     'event' => ['starts_at' => '2027-03-06 20:00:00', 'ends_at' => '2027-03-07 05:00:00'],
     'mercadopago' => ['access_token' => '', 'webhook_secret' => ''],
-    'smtp' => ['host' => '', 'port' => 587, 'user' => '', 'password' => '', 'from' => ''],
+    'chat' => [
+        'presence_ttl_seconds' => 60,
+        'notification_email' => 'diogoigarassu@gmail.com',
+    ],
+    'smtp' => [
+        'host' => 'smtp.titan.email',
+        'port' => 587,
+        'user' => 'sedes@meulocal.org',
+        'password' => '',
+        'from' => 'sedes@meulocal.org',
+        
+        'cafile' => '',
+    ],
 ];

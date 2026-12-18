@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title">
+<title id="title">Caipora</title>
+<defs><radialGradient id="night"><stop stop-color="#413055"/><stop offset="1" stop-color="#171323"/></radialGradient></defs>
+<circle cx="48" cy="48" r="46" fill="url(#night)" stroke="#c6a96c" stroke-width="2"/>
+<circle cx="48" cy="48" r="40" fill="none" stroke="#9471af" stroke-opacity=".45"/>
+<path d="M10 70Q17 63 21 71T32 70M65 72Q75 60 81 71" fill="none" stroke="#b89a69" stroke-opacity=".45" stroke-width="2"/>
+<path d="M20 62Q14 33 30 22Q47 11 65 20Q81 31 76 66L68 77H27Z" fill="#263b2f" stroke="#171e22" stroke-width="4"/><path d="M24 37Q12 26 22 20Q29 10 36 21Q42 9 49 19Q57 7 64 19Q78 14 76 31" fill="#394e38" stroke="#71815a" stroke-width="3"/><ellipse cx="48" cy="51" rx="22" ry="26" fill="#b1764a" stroke="#633f33" stroke-width="3"/><path d="M28 30Q48 21 68 31" fill="none" stroke="#90ae62" stroke-width="5"/><path d="M36 46Q41 43 45 47M53 47Q59 43 64 47" stroke="#211e20" stroke-width="3" stroke-linecap="round"/><circle cx="40" cy="48" r="2" fill="#d8cf89"/><circle cx="59" cy="48" r="2" fill="#d8cf89"/><path d="M43 62Q49 66 55 62" fill="none" stroke="#4c2828" stroke-width="3"/><path d="M65 22Q75 6 80 14Q78 25 68 29Z" fill="#d1a95e" stroke="#f0d88a" stroke-width="2"/><path d="M29 30Q24 20 18 24" fill="none" stroke="#b4cf77" stroke-width="4"/>
+<path d="M15 49L18 46L21 49L18 52ZM76 58L79 55L82 58L79 61Z" fill="#f2d88e" opacity=".8"/>
+</svg>

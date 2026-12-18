@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+<defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#070912"/><stop offset=".44" stop-color="#181126"/><stop offset="1" stop-color="#10151a"/></linearGradient>
+  <radialGradient id="moon-glow"><stop stop-color="#eed7a0" stop-opacity=".5"/><stop offset=".36" stop-color="#9f79c0" stop-opacity=".2"/><stop offset="1" stop-color="#9f79c0" stop-opacity="0"/></radialGradient>
+  <linearGradient id="moon" x2=".7" y2="1"><stop stop-color="#fff1c9"/><stop offset="1" stop-color="#b99a64"/></linearGradient>
+  <linearGradient id="bark" x2=".8" y2="1"><stop stop-color="#30243a"/><stop offset=".55" stop-color="#191922"/><stop offset="1" stop-color="#090e13"/></linearGradient>
+  <linearGradient id="path" x2="0" y2="1"><stop stop-color="#7a7180" stop-opacity=".3"/><stop offset=".5" stop-color="#4c4756"/><stop offset="1" stop-color="#242732"/></linearGradient>
+  <linearGradient id="tablecloth" x2="0" y2="1"><stop stop-color="#653951"/><stop offset="1" stop-color="#291d34"/></linearGradient>
+  <filter id="mist"><feGaussianBlur stdDeviation="20"/></filter>
+  <filter id="soft-glow"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<ellipse cx="823" cy="238" rx="470" ry="335" fill="url(#moon-glow)"/>
+<g fill="#f6e9c5">
+  <circle cx="106" cy="109" r="2"/><circle cx="230" cy="205" r="1.5"/><circle cx="357" cy="88" r="2"/>
+  <circle cx="493" cy="184" r="1.3"/><circle cx="601" cy="74" r="1.7"/><circle cx="718" cy="137" r="1.5"/>
+  <circle cx="1014" cy="93" r="1.7"/><circle cx="1161" cy="180" r="1.4"/><circle cx="1320" cy="72" r="2"/>
+  <circle cx="1480" cy="202" r="1.6"/><circle cx="1406" cy="302" r="1.2"/><circle cx="264" cy="319" r="1.3"/>
+  <circle cx="533" cy="282" r="1.4"/><circle cx="1084" cy="291" r="1.5"/>
+</g>
+<g fill="#d6baf2"><circle cx="177" cy="266" r="1.8"/><circle cx="419" cy="125" r="1.4"/><circle cx="708" cy="245" r="1.5"/><circle cx="1213" cy="123" r="1.6"/><circle cx="1518" cy="112" r="1.5"/></g>
+<circle cx="826" cy="209" r="122" fill="#e6c98a" opacity=".13"/>
+<circle cx="826" cy="209" r="91" fill="url(#moon)"/>
+<circle cx="794" cy="179" r="12" fill="#8f7652" opacity=".18"/><circle cx="854" cy="235" r="18" fill="#8f7652" opacity=".17"/><circle cx="786" cy="242" r="7" fill="#8f7652" opacity=".17"/>
+<path d="M0 518Q209 432 415 516T824 498T1215 512T1600 476V900H0Z" fill="#22202d"/>
+<path d="M0 595Q205 514 442 592T847 567T1244 595T1600 548V900H0Z" fill="#171a22"/>
+<path d="M0 677Q254 608 496 670T969 650T1320 677T1600 637V900H0Z" fill="#11171b"/>
+<!-- Silhuetas de pinheiros entre a névoa -->
+<g fill="#11151d" opacity=".86">
+ <path d="M123 551V338L74 397H102L53 463H88L28 536H213L158 463H190L143 397H171Z"/>
+ <path d="M1368 548V314L1306 390H1342L1276 468H1320L1244 545H1509L1432 466H1470L1409 390H1442Z"/>
+ <path d="M317 536V405L283 448H304L265 497H289L248 540H387L348 495H370L337 448H357Z"/>
+ <path d="M1174 537V391L1131 444H1158L1111 495H1140L1096 540H1255L1208 494H1235L1193 444H1219Z"/>
+</g>
+<!-- Troncos retorcidos fecham a clareira como moldura -->
+<g fill="url(#bark)" stroke="#100f18" stroke-width="9" stroke-linejoin="round">
+ <path d="M0 0H125Q93 106 139 202Q176 279 121 357Q75 424 118 509L185 646Q125 600 79 552Q36 508 48 449Q60 394 25 350Q-18 294 17 213Q51 131 0 83Z"/>
+ <path d="M1600 0H1469Q1507 112 1459 207Q1419 289 1478 360Q1523 416 1474 513L1414 646Q1470 600 1516 553Q1562 505 1551 448Q1540 391 1577 346Q1620 293 1584 212Q1547 128 1600 79Z"/>
+ <path d="M62 203Q181 193 266 112Q214 238 105 272M1533 193Q1422 178 1336 104Q1387 232 1496 267" fill="none" stroke="#33243a" stroke-width="27" stroke-linecap="round"/>
+ <path d="M89 332Q188 302 229 218Q212 340 119 388M1507 331Q1415 299 1376 212Q1390 336 1480 389" fill="none" stroke="#2c2234" stroke-width="25" stroke-linecap="round"/>
+</g>
+<g fill="none" stroke="#8d718d" stroke-opacity=".34" stroke-width="4">
+ <path d="M41 111Q91 190 52 263T74 412M1556 103Q1509 186 1550 255T1528 410"/>
+ <path d="M79 291Q138 278 176 232M1519 288Q1461 271 1424 225"/>
+</g>
+<!-- Névoa atravessando o caminho e a clareira -->
+<g fill="#c0abc7" opacity=".16" filter="url(#mist)">
+ <ellipse cx="329" cy="590" rx="380" ry="45"/><ellipse cx="1167" cy="577" rx="430" ry="54"/>
+ <ellipse cx="795" cy="693" rx="670" ry="62"/><ellipse cx="812" cy="450" rx="605" ry="32"/>
+</g>
+<g fill="#d8c8dd" opacity=".2">
+ <path d="M0 623Q220 586 416 621T840 610T1215 625T1600 603V622Q1353 650 1178 635T805 635T390 645T0 650Z"/>
+ <path d="M0 725Q208 696 407 722T808 714T1204 729T1600 703V720Q1330 755 1149 739T797 741T380 749T0 757Z"/>
+</g>
+<!-- Clareira e mesa comprida do jantar, iluminada por velas -->
+<g opacity=".98" transform="translate(-240 0) scale(1.3 1.05)">
+ <g fill="#201722" stroke="#8e6a4c" stroke-width="4">
+  <path d="M613 558V520Q613 503 630 503Q648 503 648 520V560M608 557H653M616 560L611 583M644 560L650 583"/>
+  <path d="M970 562V523Q970 506 987 506Q1004 506 1004 523V559M965 559H1009M974 561L969 584M1000 561L1005 584"/>
+ </g>
+ <path d="M639 547Q798 510 966 547L1024 582Q829 617 591 581Z" fill="#261a25" stroke="#9c754c" stroke-width="5"/>
+ <path d="M600 572Q818 601 1017 572L1005 601Q821 631 610 601Z" fill="url(#tablecloth)" stroke="#b9915c" stroke-width="3"/>
+ <path d="M676 600L667 653M947 600L958 653" stroke="#39272b" stroke-width="14" stroke-linecap="round"/>
+ <path d="M620 641H1003" stroke="#20171f" stroke-width="10" stroke-linecap="round"/>
+ <ellipse cx="782" cy="559" rx="38" ry="9" fill="#beb1a2" stroke="#e5d1ab" stroke-width="2"/>
+ <ellipse cx="875" cy="568" rx="34" ry="8" fill="#777c93" stroke="#d8c18e" stroke-width="2"/>
+ <path d="M725 543V520M735 545V524M953 544V518M963 543V522" stroke="#d4b575" stroke-width="5"/>
+ <path d="M720 522Q725 505 730 522Q725 530 720 522M730 525Q735 508 740 525Q735 532 730 525M948 520Q953 503 958 520Q953 528 948 520M958 524Q963 507 968 524Q963 531 958 524" fill="#f5cf73"/>
+ <circle cx="725" cy="518" r="13" fill="#ffd783" opacity=".28" filter="url(#soft-glow)"/>
+ <circle cx="953" cy="516" r="13" fill="#ffd783" opacity=".28" filter="url(#soft-glow)"/>
+ <path d="M812 538L823 520L834 538Z" fill="#7d4e86" stroke="#c99dde" stroke-width="2"/>
+ <path d="M820 520V512" stroke="#f3d58b" stroke-width="3"/>
+ <circle cx="822" cy="509" r="5" fill="#ffe291"/>
+ <path d="M646 549Q634 531 646 520Q658 531 646 549M989 550Q977 532 989 521Q1001 532 989 550" fill="#644a69" stroke="#d0b477" stroke-width="2"/>
+</g>
+<!-- Caminho de pedras convergindo para o banquete -->
+<path d="M641 900Q691 751 760 613Q791 594 831 611Q916 761 1010 900Z" fill="url(#path)" opacity=".92"/>
+<g fill="#98909a" stroke="#4b4652" stroke-width="5" opacity=".85">
+ <path d="M720 889L757 823L811 824L836 889Z"/><path d="M851 891L834 824L891 821L927 889Z"/>
+ <path d="M751 808L777 753L825 751L844 808Z"/><path d="M846 809L832 752L883 749L906 809Z"/>
+ <path d="M777 740L795 694L829 692L849 740Z"/><path d="M846 741L837 693L870 691L890 741Z"/>
+ <path d="M796 682L807 647L830 646L842 682Z"/><path d="M845 682L840 647L862 646L875 682Z"/>
+ <path d="M807 638L813 613L828 612L836 638Z"/>
+</g>
+<g fill="#314a38" stroke="#17261e" stroke-width="3">
+ <path d="M0 900L0 748L51 791L79 741L111 799L151 759L178 900Z"/>
+ <path d="M1450 900L1468 781L1515 746L1544 800L1579 758L1600 790V900Z"/>
+</g>
+<g fill="#d9c480" opacity=".9">
+ <circle cx="154" cy="670" r="4"/><circle cx="182" cy="727" r="3"/><circle cx="257" cy="647" r="3"/>
+ <circle cx="1332" cy="666" r="4"/><circle cx="1408" cy="713" r="3"/><circle cx="1270" cy="638" r="3"/>
+ <circle cx="556" cy="704" r="2.5"/><circle cx="1080" cy="693" r="2.5"/>
+</g>
+<g fill="#ffdfa0">
+ <circle cx="154" cy="670" r="12" opacity=".22" filter="url(#soft-glow)"/><circle cx="1332" cy="666" r="12" opacity=".22" filter="url(#soft-glow)"/>
+ <circle cx="257" cy="647" r="9" opacity=".2" filter="url(#soft-glow)"/><circle cx="1408" cy="713" r="9" opacity=".2" filter="url(#soft-glow)"/>
+</g>
+</svg>

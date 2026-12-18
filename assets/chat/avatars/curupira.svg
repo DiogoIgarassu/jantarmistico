@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title">
+<title id="title">Curupira</title>
+<defs><radialGradient id="night"><stop stop-color="#413055"/><stop offset="1" stop-color="#171323"/></radialGradient></defs>
+<circle cx="48" cy="48" r="46" fill="url(#night)" stroke="#c6a96c" stroke-width="2"/>
+<circle cx="48" cy="48" r="40" fill="none" stroke="#9471af" stroke-opacity=".45"/>
+<path d="M10 70Q17 63 21 71T32 70M65 72Q75 60 81 71" fill="none" stroke="#b89a69" stroke-opacity=".45" stroke-width="2"/>
+<path d="M20 57Q8 27 30 19L23 8L40 17L48 3L55 18L74 9L67 25Q88 37 74 65L65 76H28Z" fill="#c34d2e" stroke="#752c2e" stroke-width="4"/><path d="M28 33Q17 18 14 31Q17 41 28 42M68 33Q80 17 83 31Q80 41 68 42" fill="#ef9040" stroke="#9d3b2e" stroke-width="3"/><ellipse cx="48" cy="52" rx="22" ry="26" fill="#a75b37" stroke="#62382e" stroke-width="3"/><path d="M31 47Q38 42 44 47M54 47Q60 42 66 47" stroke="#351e21" stroke-width="4" stroke-linecap="round"/><circle cx="38" cy="48" r="2" fill="#f6cd67"/><circle cx="60" cy="48" r="2" fill="#f6cd67"/><path d="M41 62Q48 66 56 61" fill="none" stroke="#f1bd83" stroke-width="3" stroke-linecap="round"/><path d="M30 31L22 26M66 30L74 24" stroke="#e2c976" stroke-width="3"/>
+<path d="M15 49L18 46L21 49L18 52ZM76 58L79 55L82 58L79 61Z" fill="#f2d88e" opacity=".8"/>
+</svg>

@@ -1,3 +1,5 @@
 /config.php
 /logs/
 /vendor/
+
+/data/chat-local-ca.pem

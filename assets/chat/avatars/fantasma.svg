@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title">
+<title id="title">Fantasma</title>
+<defs><radialGradient id="night"><stop stop-color="#413055"/><stop offset="1" stop-color="#171323"/></radialGradient></defs>
+<circle cx="48" cy="48" r="46" fill="url(#night)" stroke="#c6a96c" stroke-width="2"/>
+<circle cx="48" cy="48" r="40" fill="none" stroke="#9471af" stroke-opacity=".45"/>
+<path d="M10 70Q17 63 21 71T32 70M65 72Q75 60 81 71" fill="none" stroke="#b89a69" stroke-opacity=".45" stroke-width="2"/>
+<path d="M23 74V43Q23 20 48 17Q73 20 73 43V74L64 68L56 76L48 68L39 76L31 68Z" fill="#ddd8e9" stroke="#7f7694" stroke-width="4"/><path d="M29 42Q36 30 48 30Q61 30 68 42" fill="none" stroke="#f8edff" stroke-width="4"/><ellipse cx="48" cy="49" rx="20" ry="22" fill="#ece9f4" opacity=".9"/><ellipse cx="40" cy="48" rx="3" ry="5" fill="#342c4a"/><ellipse cx="57" cy="48" rx="3" ry="5" fill="#342c4a"/><path d="M42 61Q48 66 54 61" fill="none" stroke="#80618d" stroke-width="3" stroke-linecap="round"/><path d="M29 30L22 24M67 31L74 25" stroke="#c8a8e5" stroke-width="3"/><path d="M34 18L36 12M62 21L68 15" stroke="#f1d783" stroke-width="2"/><circle cx="34" cy="17" r="2" fill="#fff2b7"/><circle cx="68" cy="14" r="2" fill="#fff2b7"/>
+<path d="M15 49L18 46L21 49L18 52ZM76 58L79 55L82 58L79 61Z" fill="#f2d88e" opacity=".8"/>
+</svg>

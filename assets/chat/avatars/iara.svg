@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title">
+<title id="title">Iara</title>
+<defs><radialGradient id="night"><stop stop-color="#413055"/><stop offset="1" stop-color="#171323"/></radialGradient></defs>
+<circle cx="48" cy="48" r="46" fill="url(#night)" stroke="#c6a96c" stroke-width="2"/>
+<circle cx="48" cy="48" r="40" fill="none" stroke="#9471af" stroke-opacity=".45"/>
+<path d="M10 70Q17 63 21 71T32 70M65 72Q75 60 81 71" fill="none" stroke="#b89a69" stroke-opacity=".45" stroke-width="2"/>
+<path d="M18 65Q13 36 29 20Q45 5 62 18Q83 35 77 68L68 78H27Z" fill="#147c7d" stroke="#153d4d" stroke-width="4"/><path d="M24 44Q12 53 22 72M70 38Q84 53 73 68" fill="none" stroke="#72d1bd" stroke-width="7" stroke-linecap="round"/><ellipse cx="48" cy="50" rx="22" ry="27" fill="#c58b68" stroke="#704c4b" stroke-width="3"/><path d="M28 35Q48 27 68 36" fill="none" stroke="#ddbf73" stroke-width="4"/><path d="M33 48Q39 44 44 48M54 48Q60 44 65 48" fill="none" stroke="#193f49" stroke-width="3" stroke-linecap="round"/><circle cx="39" cy="49" r="2" fill="#c6edcf"/><circle cx="60" cy="49" r="2" fill="#c6edcf"/><path d="M42 62Q49 66 56 61" fill="none" stroke="#7d3e55" stroke-width="3" stroke-linecap="round"/><path d="M34 27Q39 12 48 22Q56 10 63 27" fill="#79c9a8" stroke="#c4e6b5" stroke-width="2"/><circle cx="48" cy="21" r="4" fill="#f5dda0"/>
+<path d="M15 49L18 46L21 49L18 52ZM76 58L79 55L82 58L79 61Z" fill="#f2d88e" opacity=".8"/>
+</svg>

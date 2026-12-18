@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title">
+<title id="title">Bruxa moderadora</title>
+<defs><radialGradient id="night"><stop stop-color="#4c345e"/><stop offset="1" stop-color="#171323"/></radialGradient></defs>
+<circle cx="48" cy="48" r="46" fill="url(#night)" stroke="#d3b36e" stroke-width="2"/>
+<path d="M20 54Q17 29 37 26Q48 18 61 27Q79 33 75 63L66 80H29Z" fill="#32223c" stroke="#a984c8" stroke-width="3"/>
+<ellipse cx="48" cy="53" rx="22" ry="26" fill="#bb806b" stroke="#634457" stroke-width="3"/>
+<path d="M13 37L49 5L83 38Q49 31 13 37Z" fill="#30213f" stroke="#c3a2df" stroke-width="3"/>
+<path d="M14 37Q48 32 83 38L80 44Q48 38 17 44Z" fill="#6d4b80" stroke="#e0c47d" stroke-width="2"/>
+<path d="M34 49Q40 45 45 49M53 49Q59 45 64 49" fill="none" stroke="#302239" stroke-width="3" stroke-linecap="round"/>
+<circle cx="40" cy="50" r="2" fill="#e3c96e"/><circle cx="58" cy="50" r="2" fill="#e3c96e"/>
+<path d="M44 65Q49 69 55 64" fill="none" stroke="#65374d" stroke-width="3" stroke-linecap="round"/>
+<path d="M47 21L52 14L56 21L63 22L57 27L59 34L52 30L46 34L47 27L41 23Z" fill="#f0d176"/>
+<path d="M18 58L22 54L26 58L22 62ZM73 60L77 56L81 60L77 64Z" fill="#f0d176"/>
+</svg>

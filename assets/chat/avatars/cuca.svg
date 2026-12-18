@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title">
+<title id="title">Cuca</title>
+<defs><radialGradient id="night"><stop stop-color="#413055"/><stop offset="1" stop-color="#171323"/></radialGradient></defs>
+<circle cx="48" cy="48" r="46" fill="url(#night)" stroke="#c6a96c" stroke-width="2"/>
+<circle cx="48" cy="48" r="40" fill="none" stroke="#9471af" stroke-opacity=".45"/>
+<path d="M10 70Q17 63 21 71T32 70M65 72Q75 60 81 71" fill="none" stroke="#b89a69" stroke-opacity=".45" stroke-width="2"/>
+<path d="M18 61Q9 36 26 21Q48 5 69 20Q87 36 76 67L66 79H27Z" fill="#5c7152" stroke="#293a36" stroke-width="4"/><path d="M26 30Q15 20 20 12Q34 13 39 23Q52 7 61 20Q79 13 79 29" fill="#db793e" stroke="#8e4938" stroke-width="4"/><path d="M25 26L71 26L63 34H31Z" fill="#352343" stroke="#b894d2" stroke-width="2"/><path d="M48 8L68 27L28 27Z" fill="#46325d" stroke="#d4b3eb" stroke-width="3"/><path d="M27 44Q48 31 69 44L66 64Q58 75 48 76Q35 73 30 63Z" fill="#799361" stroke="#354b3c" stroke-width="3"/><ellipse cx="48" cy="62" rx="19" ry="9" fill="#a3ae73"/><path d="M31 45Q39 41 45 46M52 46Q58 41 66 45" stroke="#27362d" stroke-width="4" stroke-linecap="round"/><circle cx="38" cy="47" r="3" fill="#f3d367"/><circle cx="59" cy="47" r="3" fill="#f3d367"/><path d="M41 63Q48 68 55 63" fill="none" stroke="#43543c" stroke-width="3"/><circle cx="38" cy="61" r="2" fill="#343c34"/><circle cx="58" cy="61" r="2" fill="#343c34"/><path d="M33 37L39 35M57 35L64 37" stroke="#e3ae62" stroke-width="3"/>
+<path d="M15 49L18 46L21 49L18 52ZM76 58L79 55L82 58L79 61Z" fill="#f2d88e" opacity=".8"/>
+</svg>
