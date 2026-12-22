@@ -1,0 +1,4 @@
+[2026-12-19T20:05:06+00:00] PDOException: SQLSTATE[HY000] [2002] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente in C:\xampp\htdocs\jantarmistico\database\connect.php:25
+[2026-12-19T20:05:09+00:00] PDOException: SQLSTATE[HY000] [2002] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente in C:\xampp\htdocs\jantarmistico\database\connect.php:25
+[2026-12-19T20:05:11+00:00] PDOException: SQLSTATE[HY000] [2002] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente in C:\xampp\htdocs\jantarmistico\database\connect.php:25
+[2026-12-19T20:05:14+00:00] PDOException: SQLSTATE[HY000] [2002] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente in C:\xampp\htdocs\jantarmistico\database\connect.php:25
